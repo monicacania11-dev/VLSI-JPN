@@ -1,0 +1,56 @@
+===== out_fha_default =====
+vivado_version 2026.1
+part xc7s25csga225-1
+variant fha  generics APPROX=0 PRUNE=0 PMODE=0 TL=5 TH=76 PO1=8 PO2=2 PI1=8 PI2=8 SH1=9 SH2=6 SH3=9
+clock_period_ns 10.0
+WNS_setup_ns 0.238
+WHS_hold_ns 0.093
+timing_met yes
+LUT 7569
+FF 5632
+BRAM 42.5
+DSP 1
+config_PO1-PO2-PI1-PI2 8-2-8-8
+
+===== out_fha_usedsp =====
+vivado_version 2026.1
+part xc7s25csga225-1
+variant fha  generics APPROX=0 PRUNE=0 PMODE=0 TL=5 TH=76 PO1=8 PO2=2 PI1=8 PI2=8 SH1=9 SH2=6 SH3=9
+clock_period_ns 10.0
+WNS_setup_ns 0.342
+WHS_hold_ns 0.070
+timing_met yes
+LUT 2688
+FF 3644
+BRAM 42.5
+DSP 75
+config_PO1-PO2-PI1-PI2 8-2-8-8
+
+===== out_afha_4-1-4-4_10.0ns =====
+vivado_version 2026.1
+part xc7s25csga225-1
+variant afha  generics APPROX=1 PRUNE=1 PMODE=0 TL=5 TH=76 PO1=4 PO2=1 PI1=4 PI2=4 SH1=9 SH2=6 SH3=9
+clock_period_ns 10.0
+WNS_setup_ns 0.547
+WHS_hold_ns 0.093
+timing_met yes
+LUT 5907
+FF 8790
+BRAM 41
+DSP 0
+config_PO1-PO2-PI1-PI2 4-1-4-4
+
+===== out_fha_4-1-4-4_10.0ns =====
+vivado_version 2026.1
+part xc7s25csga225-1
+variant fha  generics APPROX=0 PRUNE=0 PMODE=0 TL=5 TH=76 PO1=4 PO2=1 PI1=4 PI2=4 SH1=9 SH2=6 SH3=9
+clock_period_ns 10.0
+WNS_setup_ns 0.221
+WHS_hold_ns 0.070
+timing_met yes
+LUT 1662
+FF 2618
+BRAM 41
+DSP 49
+config_PO1-PO2-PI1-PI2 4-1-4-4
+
